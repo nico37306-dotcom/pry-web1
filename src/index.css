@@ -1,0 +1,260 @@
+/* Estilos generales que usan todas las páginas */
+
+body {
+  font-family: 'Figtree', 'Segoe UI', sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #5a4a40;
+  background-color: #ffffff;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+  font-weight: 700;
+  line-height: 1;
+  color: #2e1c14;
+}
+
+h1 {
+  font-size: clamp(2.8rem, 7vw, 4.5rem);
+}
+
+h2 {
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.6rem;
+}
+
+a {
+  color: #a3192e;
+}
+
+a:hover {
+  color: #7c1222;
+}
+
+/* Borde amarillo cuando se navega con la tecla Tab */
+:focus-visible {
+  outline: 3px solid #e3a33b;
+  outline-offset: 2px;
+}
+
+/* Textos */
+.texto-sello {
+  font-family: 'Big Shoulders Stencil Display', Impact, sans-serif;
+  font-weight: 800;
+  line-height: 0.95;
+}
+
+.texto-destacado {
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+.texto-chico {
+  font-size: 0.85rem;
+}
+
+.precio {
+  font-family: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: #a3192e;
+  white-space: nowrap;
+}
+
+.foto-redondeada {
+  width: 100%;
+  border-radius: 22px;
+  box-shadow: 0 18px 40px rgba(46, 28, 20, 0.3);
+  object-fit: cover;
+}
+
+/* Secciones */
+.seccion {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.seccion-pergamino {
+  background-color: #f8f2e9;
+}
+
+.seccion-verde {
+  background-color: #1f3d2e;
+  color: #e9d8be;
+}
+
+.seccion-verde h2,
+.seccion-verde h3 {
+  color: #ffffff;
+}
+
+/* Botones: se usan como className="boton boton-cereza" */
+.boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.4rem;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  font-family: 'Figtree', 'Segoe UI', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.boton-cereza {
+  background-color: #a3192e;
+  color: #ffffff;
+}
+
+.boton-cereza:hover {
+  background-color: #7c1222;
+  color: #ffffff;
+}
+
+.boton-verde {
+  background-color: #1f3d2e;
+  color: #ffffff;
+}
+
+.boton-verde:hover {
+  background-color: #2d5541;
+  color: #ffffff;
+}
+
+.boton-miel {
+  background-color: #e3a33b;
+  color: #2e1c14;
+}
+
+.boton-miel:hover {
+  background-color: #d4922a;
+  color: #2e1c14;
+}
+
+.boton-claro {
+  background-color: transparent;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.boton-claro:hover {
+  background-color: #ffffff;
+  color: #2e1c14;
+}
+
+.boton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.enlace-fuerte {
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+
+/* Etiquetas de colores */
+.etiqueta {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background-color: #e9d8be;
+  color: #2e1c14;
+}
+
+.etiqueta-vegano {
+  background-color: #4f6f55;
+  color: #ffffff;
+}
+
+.etiqueta-nuevo {
+  background-color: #e3a33b;
+}
+
+.etiqueta-favorito {
+  background-color: #a3192e;
+  color: #ffffff;
+}
+
+/* Botones de filtro (Menú y Eventos) */
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.filtro {
+  padding: 0.5rem 1.1rem;
+  border: 2px solid #e9d8be;
+  border-radius: 50px;
+  background-color: #ffffff;
+  color: #2e1c14;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filtro:hover {
+  border-color: #2e1c14;
+}
+
+.filtro-activo,
+.filtro-activo:hover {
+  background-color: #1f3d2e;
+  border-color: #1f3d2e;
+  color: #ffffff;
+}
+
+/* Cambios a los formularios y acordeones de Bootstrap */
+.form-label {
+  font-weight: 600;
+  color: #2e1c14;
+}
+
+.form-control,
+.form-select {
+  border: 2px solid #e9d8be;
+  padding: 0.65rem 0.9rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #a3192e;
+  box-shadow: none;
+}
+
+.form-check-input:checked {
+  background-color: #a3192e;
+  border-color: #a3192e;
+}
+
+.accordion-button {
+  font-weight: 600;
+  color: #2e1c14;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #f8f2e9;
+  color: #2e1c14;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+}
+
+.modal-title {
+  font-family: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+  font-size: 1.6rem;
+  color: #2e1c14;
+}
